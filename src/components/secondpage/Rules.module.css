@@ -1,0 +1,12 @@
+
+.box{
+    background-color: #FBF1F1;
+    padding: 23px;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 24px;
+    border-radius: 10px;
+}
+h2{
+    margin-bottom: 24px;
+}

@@ -1,0 +1,49 @@
+.dicerr {
+    align-items: center;
+    display: flex;
+    margin-top: 42px;
+    flex-direction: column;
+}
+
+/* DICE IMAGE */
+.dice img {
+    cursor: pointer;
+    height: 250px;
+    width: 250px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* TEXT */
+p {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+/* ---------------------- */
+/* 📱 RESPONSIVE STYLES   */
+/* ---------------------- */
+
+/* Tablets (768px and below) */
+@media (max-width: 768px) {
+    .dice img {
+        height: 180px;
+        width: 180px;
+    }
+
+    p {
+        font-size: 20px;
+    }
+}
+
+/* Mobile Phones (480px and below) */
+@media (max-width: 480px) {
+    .dice img {
+        height: 140px;
+        width: 140px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+}
