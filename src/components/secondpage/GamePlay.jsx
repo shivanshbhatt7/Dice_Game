@@ -11,7 +11,7 @@ const GamePlay = () => {
   const [selected, setSelected] = useState();
   const [error, setError] = useState("");
   const generatenum = (min, max) => {
-    return (Math.floor(Math.random() * (max - min) + min));
+    return (Math.floor(Math.random() * (max - min) + min));   
   };
   const roledice = () => {
     if(!selected){
